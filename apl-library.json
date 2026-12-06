@@ -1,0 +1,20 @@
+{
+  "name": "scrapy_zyte_smartproxy",
+  "package": "scrapy-zyte-smartproxy",
+  "version": "1.0.0",
+  "title": "مكتبة scrapy_zyte_smartproxy — مكتبة scrapy_zyte_smartproxy للغة APL للغة APL",
+  "description": "مكتبة scrapy_zyte_smartproxy للغة APL. كلمات عربية للغة APL تلف حزمة scrapy_zyte_smartproxy.",
+  "entry": "scrapy_zyte_smartproxy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scrapy-zyte-smartproxy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scrapy_zyte_smartproxy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scrapy_zyte_smartproxy"
+}
