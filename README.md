@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة scrapy_zyte_smartproxy للغة APL
 
 مكتبة scrapy_zyte_smartproxy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `scrapy_zyte_smartproxy`.
